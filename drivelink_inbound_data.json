@@ -1,0 +1,68 @@
+{
+  "_about": "DriveLink Distribution — inbound consignment data for the P3 three-way match automation. Synthetic data created for the Business Process Automation assignment.",
+  "generatedOn": "2026-12-05",
+  "oem": "E-Motion Mobility",
+  "policy": {
+    "pricetolerancePct": 1.0,
+    "qtyToleranceUnits": 0,
+    "autoPostCeilingInr": 3000000
+  },
+  "purchaseOrders": [
+    { "poRef": "PO-EMM-2026-0305", "status": "Open",   "model": "E-Motion Surge 3W",  "orderedQty": 8,  "unitPriceInr": 248000, "windowFrom": "2026-11-28", "windowTo": "2026-12-04" },
+    { "poRef": "PO-EMM-2026-0307", "status": "Open",   "model": "E-Motion Surge 3W",  "orderedQty": 10, "unitPriceInr": 248000, "windowFrom": "2026-11-30", "windowTo": "2026-12-06" },
+    { "poRef": "PO-EMM-2026-0311", "status": "Open",   "model": "E-Motion Surge 3W",  "orderedQty": 12, "unitPriceInr": 248000, "windowFrom": "2026-12-01", "windowTo": "2026-12-07" },
+    { "poRef": "PO-EMM-2026-0313", "status": "Open",   "model": "E-Motion Haul 4W",   "orderedQty": 6,  "unitPriceInr": 612000, "windowFrom": "2026-12-01", "windowTo": "2026-12-08" },
+    { "poRef": "PO-EMM-2026-0315", "status": "Open",   "model": "E-Motion Surge 3W",  "orderedQty": 9,  "unitPriceInr": 248000, "windowFrom": "2026-11-20", "windowTo": "2026-11-26" },
+    { "poRef": "PO-EMM-2026-0298", "status": "Closed", "model": "E-Motion Surge 3W",  "orderedQty": 8,  "unitPriceInr": 248000, "windowFrom": "2026-09-10", "windowTo": "2026-09-16" }
+  ],
+  "consignments": [
+    {
+      "asnRef": "ASN-EMM-88210", "poRef": "PO-EMM-2026-0305",
+      "transporter": "Deccan Carriers (MH-12-GH-4471)", "arrivedOn": "2026-12-02",
+      "asnQty": 8,
+      "manifestVins": ["MD9EM3W24R1104700","MD9EM3W24R1104701","MD9EM3W24R1104702","MD9EM3W24R1104703","MD9EM3W24R1104704","MD9EM3W24R1104705","MD9EM3W24R1104706","MD9EM3W24R1104707"],
+      "scannedVins":  ["MD9EM3W24R1104700","MD9EM3W24R1104701","MD9EM3W24R1104702","MD9EM3W24R1104703","MD9EM3W24R1104704","MD9EM3W24R1104705","MD9EM3W24R1104706","MD9EM3W24R1104707"],
+      "invoiceRef": "INV-EMM-5501", "invoiceQty": 8, "invoiceUnitPriceInr": 248000
+    },
+    {
+      "asnRef": "ASN-EMM-88211", "poRef": "PO-EMM-2026-0307",
+      "transporter": "Deccan Carriers (MH-12-GH-4471)", "arrivedOn": "2026-12-03",
+      "asnQty": 10,
+      "manifestVins": ["MD9EM3W24R1104710","MD9EM3W24R1104711","MD9EM3W24R1104712","MD9EM3W24R1104713","MD9EM3W24R1104714","MD9EM3W24R1104715","MD9EM3W24R1104716","MD9EM3W24R1104717","MD9EM3W24R1104718","MD9EM3W24R1104719"],
+      "scannedVins":  ["MD9EM3W24R1104710","MD9EM3W24R1104711","MD9EM3W24R1104712","MD9EM3W24R1104713","MD9EM3W24R1104714","MD9EM3W24R1104715","MD9EM3W24R1104716","MD9EM3W24R1104717","MD9EM3W24R1104718","MD9EM3W24R1104719"],
+      "invoiceRef": "INV-EMM-5503", "invoiceQty": 10, "invoiceUnitPriceInr": 254000
+    },
+    {
+      "asnRef": "ASN-EMM-88214", "poRef": "PO-EMM-2026-0311",
+      "transporter": "Sahyadri Logistics (MH-14-AB-9920)", "arrivedOn": "2026-12-04",
+      "asnQty": 12,
+      "manifestVins": ["MD9EM3W24R1104780","MD9EM3W24R1104781","MD9EM3W24R1104782","MD9EM3W24R1104783","MD9EM3W24R1104784","MD9EM3W24R1104785","MD9EM3W24R1104786","MD9EM3W24R1104787","MD9EM3W24R1104788","MD9EM3W24R1104789","MD9EM3W24R1104790","MD9EM3W24R1104791"],
+      "scannedVins":  ["MD9EM3W24R1104780","MD9EM3W24R1104781","MD9EM3W24R1104782","MD9EM3W24R1104783","MD9EM3W24R1104784","MD9EM3W24R1104785","MD9EM3W24R1104787","MD9EM3W24R1104788","MD9EM3W24R1104789","MD9EM3W24R1104790","MD9EM3W24R1104799"],
+      "invoiceRef": "INV-EMM-5512", "invoiceQty": 12, "invoiceUnitPriceInr": 252000
+    },
+    {
+      "asnRef": "ASN-EMM-88216", "poRef": "PO-EMM-2026-0313",
+      "transporter": "Deccan Carriers (MH-12-GH-4188)", "arrivedOn": "2026-12-04",
+      "asnQty": 6,
+      "manifestVins": ["MD9EM4W24R2201340","MD9EM4W24R2201341","MD9EM4W24R2201342","MD9EM4W24R2201343","MD9EM4W24R2201344","MD9EM4W24R2201345"],
+      "scannedVins":  ["MD9EM4W24R2201340","MD9EM4W24R2201341","MD9EM4W24R2201342","MD9EM4W24R2201343","MD9EM4W24R2201344"],
+      "invoiceRef": "INV-EMM-5515", "invoiceQty": 6, "invoiceUnitPriceInr": 612000
+    },
+    {
+      "asnRef": "ASN-EMM-88218", "poRef": "PO-EMM-2026-0315",
+      "transporter": "Konkan Roadways (MH-09-CJ-3312)", "arrivedOn": "2026-12-01",
+      "asnQty": 9,
+      "manifestVins": ["MD9EM3W24R1104820","MD9EM3W24R1104821","MD9EM3W24R1104822","MD9EM3W24R1104823","MD9EM3W24R1104824","MD9EM3W24R1104825","MD9EM3W24R1104826","MD9EM3W24R1104827","MD9EM3W24R1104828"],
+      "scannedVins":  ["MD9EM3W24R1104820","MD9EM3W24R1104821","MD9EM3W24R1104822","MD9EM3W24R1104823","MD9EM3W24R1104824","MD9EM3W24R1104825","MD9EM3W24R1104826","MD9EM3W24R1104827","MD9EM3W24R1104828"],
+      "invoiceRef": "INV-EMM-5518", "invoiceQty": 9, "invoiceUnitPriceInr": 248000
+    },
+    {
+      "asnRef": "ASN-EMM-88220", "poRef": "PO-EMM-2026-0298",
+      "transporter": "Deccan Carriers (MH-12-GH-4471)", "arrivedOn": "2026-12-05",
+      "asnQty": 8,
+      "manifestVins": ["MD9EM3W24R1104600","MD9EM3W24R1104601","MD9EM3W24R1104602","MD9EM3W24R1104603","MD9EM3W24R1104604","MD9EM3W24R1104605","MD9EM3W24R1104606","MD9EM3W24R1104607"],
+      "scannedVins":  ["MD9EM3W24R1104600","MD9EM3W24R1104601","MD9EM3W24R1104602","MD9EM3W24R1104603","MD9EM3W24R1104604","MD9EM3W24R1104605","MD9EM3W24R1104606","MD9EM3W24R1104607"],
+      "invoiceRef": "INV-EMM-5520", "invoiceQty": 8, "invoiceUnitPriceInr": 248000
+    }
+  ]
+}
